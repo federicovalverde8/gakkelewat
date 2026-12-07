@@ -6,11 +6,9 @@ GakKelewat membaca grup chat angkatan, kelas, dan kepanitiaan, lalu menyaring pe
 
 Proyek Kelompok **Dasar-Dasar Pemrograman 1**, Fakultas Ilmu Komputer Universitas Indonesia, Semester Gasal 2026/2027.
 
-| Agenda | Ringkasan | Bot Telegram |
-|---|---|---|
-| ![Halaman agenda](docs/gambar/web-agenda.png) | ![Halaman ringkasan](docs/gambar/web-ringkasan.png) | ![Bot Telegram](docs/gambar/bot-telegram.png) |
+![Fondasi desain GakKelewat](docs/gambar/fondasi-desain.png)
 
-Desain lengkap ada di [Figma](https://www.figma.com/design/HYjQ607zqXCfS8kc9YNw0e) dan diagram arsitektur di [FigJam](https://www.figma.com/board/ZMjS9ZU9Cnvl91sKW1mXak).
+Desain layar Agenda, Ringkasan, dan bot Telegram ada di [Figma](https://www.figma.com/design/HYjQ607zqXCfS8kc9YNw0e), diagram arsitektur di [FigJam](https://www.figma.com/board/ZMjS9ZU9Cnvl91sKW1mXak). Tangkapan layar aplikasi yang sudah berjalan menyusul.
 
 ---
 
@@ -69,7 +67,7 @@ flowchart LR
 - **SQLite** untuk menyimpan agenda, status pengingat, dan statistik
 - Standar **iCalendar (RFC 5545)** untuk ekspor kalender, termasuk alarm dan pelipatan baris
 - Pembacaan berkas **zip** dan **JSON**
-- **Unit test** dengan pytest (76 tes)
+- **Unit test** dengan pytest (77 tes)
 - Desain antarmuka di **Figma** memakai variabel warna dan komponen
 
 ## Seberapa akurat?
@@ -79,12 +77,12 @@ Jalankan `python -m gakkelewat evaluasi`. Hasil saat ini:
 | Bagian | Metode | Hasil |
 |---|---|---|
 | Penting vs obrolan | Naive Bayes + kata sinyal | akurasi 96,0%, recall pesan penting 98,9% |
-| 7 kategori | Naive Bayes saja | akurasi 65,6% |
-| 7 kategori | Naive Bayes + kata sinyal | akurasi 74,1% |
+| 7 kategori | Naive Bayes saja | akurasi 67,0% |
+| 7 kategori | Naive Bayes + kata sinyal | akurasi 76,3% |
 | Deteksi penipuan | Aturan + cek link saja | F1 94,7% |
 | Deteksi penipuan | Naive Bayes saja | F1 80,5% |
 | Deteksi penipuan | Gabungan (dipakai aplikasi) | F1 95,1% |
-| Pembaca tanggal | 45 kasus uji | 95,6% benar |
+| Pembaca tanggal | 46 kasus uji | 95,7% benar |
 
 Semua angka dihitung dengan validasi silang 5 lipatan pada dataset buatan tim (`data/dataset_pesan_grup.csv` berisi 224 pesan, `data/dataset_penipuan.csv` berisi 160 pesan). Dataset ini masih kecil, jadi akurasi pada chat sungguhan bisa lebih rendah. Menambah contoh asli dari grup sendiri adalah cara termudah untuk meningkatkan akurasi.
 
@@ -112,7 +110,7 @@ Buka `http://localhost:8501`, lalu unggah export chat atau tekan **Coba pakai co
 
 ```bash
 python -m gakkelewat ringkas data/contoh/*.txt --acuan terakhir --kata-kunci DDP --ics agenda.ics
-python -m gakkelewat cek "Rapat pleno besok jam 7 malam di gedung A, wajib hadir"
+python -m gakkelewat cek "Rapat kelompok besok jam 7 malam di ruang A.5.51, wajib hadir"
 python -m gakkelewat evaluasi
 python -m pytest
 ```
@@ -174,11 +172,11 @@ gakkelewat/
 
 | Nama | NPM | Bagian |
 |---|---|---|
-| Aldiano Kautsar Fadillah | 2606887430 | Pembaca chat dan pembaca tanggal |
-| Arya Setyo Prabowo | 2606858954 | Machine learning, klasifikasi, deteksi penipuan, evaluasi |
-| Frederico Antonio Thamrin | 2606748295 | Agenda, web, bot Telegram, kalender, desain Figma |
+| (isi) | (isi) | Pembaca chat dan pembaca tanggal |
+| (isi) | (isi) | Machine learning, klasifikasi, deteksi penipuan, evaluasi |
+| (isi) | (isi) | Agenda, web, bot Telegram, kalender, desain Figma |
 
-Kelompok 16 · Asisten dosen pembimbing: RND
+Asisten dosen pembimbing: (isi)
 
 ## Penggunaan AI
 

@@ -30,7 +30,7 @@ Pembagian kelompok cek di sheet kelas.
 01/12/26 15.25 - Oki Ramadhan: gw nitip absen dong canda
 01/12/26 16.19 - Hana Salsabila: otw kampus
 01/12/26 16.20 - Made Surya: ada yang tau fotokopi yang buka jam segini?
-01/12/26 16.46 - Gita Ananda: yang tadi ninggalin payung di 2301 siapa ya
+01/12/26 16.46 - Gita Ananda: yang tadi ninggalin payung di A.2.03 siapa ya
 01/12/26 17.09 - Ilham Maulana: ada yang tau fotokopi yang buka jam segini?
 01/12/26 17.14 - Made Surya: ngantuk banget kelas pagi
 01/12/26 17.39 - Oki Ramadhan: mana nih yang katanya mau traktir
@@ -43,7 +43,7 @@ Pembagian kelompok cek di sheet kelas.
 01/12/26 19.00 - Dimas Saputra: siap
 01/12/26 19.04 - Putri Amelia: siapa yang bawa charger tipe C
 01/12/26 19.07 - Jessica Tan: thanks ya
-01/12/26 19.11 - Vania Kurnia: yang tadi ninggalin payung di 2301 siapa ya
+01/12/26 19.11 - Vania Kurnia: yang tadi ninggalin payung di A.2.03 siapa ya
 01/12/26 19.16 - Oki Ramadhan: selamat ulang tahun Gita! wish you all the best
 01/12/26 19.29 - Dimas Saputra: otw
 01/12/26 19.43 - Hana Salsabila: gw nitip absen dong canda
@@ -83,8 +83,8 @@ Pembagian kelompok cek di sheet kelas.
 01/12/26 23.11 - Sekar Arum: anjay
 01/12/26 23.12 - Jessica Tan: iya kak
 01/12/26 23.23 - Teguh Prakoso: anjay
-01/12/26 23.25 - Nadia Putri: hujan deres banget di Kukusan
-01/12/26 23.36 - Dimas Saputra: yang tadi ninggalin payung di 2301 siapa ya
+01/12/26 23.25 - Nadia Putri: hujan deres banget di Depok
+01/12/26 23.36 - Dimas Saputra: yang tadi ninggalin payung di A.2.03 siapa ya
 01/12/26 23.48 - Nadia Putri: ada yang punya catatan statistika minggu lalu?
 01/12/26 23.48 - Gita Ananda: kelas tadi seru juga ya
 01/12/26 23.54 - Dimas Saputra: ada yang tau fotokopi yang buka jam segini?
@@ -99,7 +99,7 @@ Pembagian kelompok cek di sheet kelas.
 02/12/26 10.52 - Made Surya: udah coba restart?
 02/12/26 10.53 - Putri Amelia: kantin lagi rame banget
 02/12/26 10.53 - Vania Kurnia: oh udah bisa makasih
-02/12/26 11.43 - Ilham Maulana: yang tadi ninggalin payung di 2301 siapa ya
+02/12/26 11.43 - Ilham Maulana: yang tadi ninggalin payung di A.2.03 siapa ya
 02/12/26 12.02 - Eka Wulandari: lol
 02/12/26 13.21 - Made Surya: <Media tidak disertakan>
 02/12/26 13.35 - Nadia Putri: <Media tidak disertakan>
@@ -124,7 +124,7 @@ Pembagian kelompok cek di sheet kelas.
 02/12/26 18.03 - Nadia Putri: ada yang di kantin? nitip es teh dong
 02/12/26 18.34 - Jessica Tan: lol
 02/12/26 18.35 - Eka Wulandari: laper
-02/12/26 18.38 - Farhan Akbar: yang tadi ninggalin payung di 2301 siapa ya
+02/12/26 18.38 - Farhan Akbar: yang tadi ninggalin payung di A.2.03 siapa ya
 02/12/26 18.49 - Jessica Tan: <Media tidak disertakan>
 02/12/26 18.59 - Eka Wulandari: semangat UAS nanti
 02/12/26 19.03 - Andi Pratama: wkwkwk anjir
@@ -147,7 +147,7 @@ Pembagian kelompok cek di sheet kelas.
 02/12/26 20.52 - Gita Ananda: gw nitip absen dong canda
 02/12/26 20.54 - Kevin Wijaya: keren presentasi kalian tadi
 02/12/26 20.56 - Nadia Putri: ada yang di kantin? nitip es teh dong
-02/12/26 21.15 - Laras Ayu: hujan deres banget di Kukusan
+02/12/26 21.15 - Laras Ayu: hujan deres banget di Depok
 02/12/26 21.17 - Made Surya: makasih semuanya 🥹
 02/12/26 21.17 - Jessica Tan: kelas tadi seru juga ya
 02/12/26 21.32 - Putri Amelia: kangen rumah huhu
@@ -182,7 +182,7 @@ Pembagian kelompok cek di sheet kelas.
 03/12/26 09.15 - Sekar Arum: iya bener
 03/12/26 09.25 - Made Surya: makan apa ya enaknya
 03/12/26 10.13 - Ilham Maulana: ini relate banget wkwk
-03/12/26 10.17 - Rizky Fauzan: yang tadi ninggalin payung di 2301 siapa ya
+03/12/26 10.17 - Rizky Fauzan: yang tadi ninggalin payung di A.2.03 siapa ya
 03/12/26 10.52 - Andi Pratama: kangen rumah huhu
 03/12/26 11.05 - Andi Pratama: semangat UAS nanti
 03/12/26 12.06 - Andi Pratama: <Media tidak disertakan>
@@ -253,11 +253,11 @@ Pembagian kelompok cek di sheet kelas.
 04/12/26 08.03 - Citra Kosma: ngantuk banget kelas pagi
 04/12/26 08.13 - Andi Pratama: Pesan ini telah dihapus
 04/12/26 08.29 - Ilham Maulana: ada yang punya catatan statistika minggu lalu?
-04/12/26 09.20 - Ilham Maulana: hujan deres banget di Kukusan
+04/12/26 09.20 - Ilham Maulana: hujan deres banget di Depok
 04/12/26 09.56 - Dimas Saputra: aamiin
 04/12/26 10.03 - Jessica Tan: bikun lama banget astaga
 04/12/26 10.07 - Sekar Arum: keren presentasi kalian tadi
-04/12/26 10.30 - Citra Kosma: Pengumuman: Kuliah pengganti MD1 dilaksanakan Sabtu, 12 Desember 2026 pukul 08.00 WIB di ruang 2.2304. Wajib hadir ya
+04/12/26 10.30 - Citra Kosma: Pengumuman: Kuliah pengganti MD1 dilaksanakan Sabtu, 12 Desember 2026 pukul 08.00 WIB di ruang A.2.03. Wajib hadir ya
 04/12/26 11.08 - Sekar Arum: udah coba restart?
 04/12/26 12.05 - Sekar Arum: baru bangun wkwk
 04/12/26 12.12 - Made Surya: iya nanti gw kabarin
@@ -273,7 +273,7 @@ Pembagian kelompok cek di sheet kelas.
 04/12/26 16.55 - Sekar Arum: makasih semuanya 🥹
 04/12/26 17.16 - Ilham Maulana: hbd gita
 04/12/26 17.27 - Gita Ananda: ini relate banget wkwk
-04/12/26 17.31 - Rizky Fauzan: yang tadi ninggalin payung di 2301 siapa ya
+04/12/26 17.31 - Rizky Fauzan: yang tadi ninggalin payung di A.2.03 siapa ya
 04/12/26 18.08 - Ilham Maulana: siapa yang bawa charger tipe C
 04/12/26 18.14 - Oki Ramadhan: gw nitip absen dong canda
 04/12/26 18.53 - Ilham Maulana: anjay
@@ -341,7 +341,7 @@ Pembagian kelompok cek di sheet kelas.
 05/12/26 15.37 - Made Surya: ada yang di kantin? nitip es teh dong
 05/12/26 15.47 - Sekar Arum: kelas tadi seru juga ya
 05/12/26 16.00 - Putri Amelia: selamat pagi semuanya
-05/12/26 16.03 - Jessica Tan: [OPEN RECRUITMENT] GDGoC UI membuka pendaftaran core team 2027! Daftar di bit.ly/oprec-gdgoc-ui paling lambat 15 Desember. Ada divisi tech, design, dan community
+05/12/26 16.03 - Jessica Tan: [OPEN RECRUITMENT] Pendaftaran asisten dosen DDP semester genap dibuka! Daftar di bit.ly/oprec-asdos-ddp paling lambat 15 Desember. Syarat nilai DDP minimal A minus
 05/12/26 16.04 - Vania Kurnia: gw telat bangun lagi parah
 05/12/26 16.11 - Laras Ayu: lol
 05/12/26 16.25 - Kevin Wijaya: wkwk sama gw juga error
@@ -351,7 +351,7 @@ Pembagian kelompok cek di sheet kelas.
 05/12/26 16.58 - Gita Ananda: siap
 05/12/26 17.15 - Sekar Arum: gila tugasnya banyak banget minggu ini
 05/12/26 17.32 - Eka Wulandari: oh udah bisa makasih
-05/12/26 17.58 - Hana Salsabila: hujan deres banget di Kukusan
+05/12/26 17.58 - Hana Salsabila: hujan deres banget di Depok
 05/12/26 18.07 - Teguh Prakoso: mana nih yang katanya mau traktir
 05/12/26 18.20 - Farhan Akbar: gw nitip absen dong canda
 05/12/26 18.21 - Farhan Akbar: oh udah bisa makasih
@@ -368,7 +368,7 @@ Pembagian kelompok cek di sheet kelas.
 05/12/26 20.15 - Dimas Saputra: ini relate banget wkwk
 05/12/26 20.16 - Bunga Lestari: akhirnya weekend
 05/12/26 20.49 - Andi Pratama: sip noted
-05/12/26 20.58 - Gita Ananda: hujan deres banget di Kukusan
+05/12/26 20.58 - Gita Ananda: hujan deres banget di Depok
 05/12/26 20.59 - Rizky Fauzan: hbd gita
 05/12/26 21.14 - Hana Salsabila: siapa yang abis ini ke perpus?
 05/12/26 21.39 - Jessica Tan: aamiin
@@ -405,7 +405,7 @@ Surat Undangan Pernikahan Digital.apk
 06/12/26 10.44 - Sekar Arum: makan apa ya enaknya
 06/12/26 10.48 - Teguh Prakoso: kantin lagi rame banget
 06/12/26 10.57 - Putri Amelia: iya kak
-06/12/26 11.20 - Hana Salsabila: Lomba business case nasional dibuka, pendaftaran gratis sampai 20 Desember. Tim maksimal 3 orang, info lengkap di instagram panitia
+06/12/26 11.20 - Hana Salsabila: Lomba competitive programming tingkat nasional dibuka, pendaftaran gratis sampai 20 Desember. Tim maksimal 3 orang, info lengkap di instagram panitia
 06/12/26 11.39 - Sekar Arum: kantin lagi rame banget
 06/12/26 11.44 - Made Surya: <Media tidak disertakan>
 06/12/26 12.45 - Bunga Lestari: hbd gita
@@ -446,7 +446,7 @@ Surat Undangan Pernikahan Digital.apk
 06/12/26 19.51 - Laras Ayu: noted kak terima kasih
 06/12/26 19.51 - Oki Ramadhan: udah coba restart?
 06/12/26 20.04 - Bunga Lestari: kopi dulu biar melek
-06/12/26 20.10 - Citra Kosma: Teman-teman, kuis 3 Agama Katolik dibuka di SCELE besok jam 19.00 sampai jam 21.00 ya, durasi 30 menit
+06/12/26 20.10 - Citra Kosma: Teman-teman, kuis 3 Statistika dibuka di SCELE besok jam 19.00 sampai jam 21.00 ya, durasi 30 menit
 06/12/26 20.10 - Vania Kurnia: <Media tidak disertakan>
 06/12/26 20.17 - Jessica Tan: kopi dulu biar melek
 06/12/26 20.24 - Sekar Arum: ngantuk banget kelas pagi
@@ -458,8 +458,8 @@ Surat Undangan Pernikahan Digital.apk
 06/12/26 21.04 - Farhan Akbar: liftnya mati lagi
 06/12/26 21.17 - Hana Salsabila: thanks ya
 06/12/26 21.25 - Farhan Akbar: oh udah bisa makasih
-06/12/26 21.29 - Oki Ramadhan: hujan deres banget di Kukusan
-06/12/26 22.03 - Made Surya: yang tadi ninggalin payung di 2301 siapa ya
+06/12/26 21.29 - Oki Ramadhan: hujan deres banget di Depok
+06/12/26 22.03 - Made Surya: yang tadi ninggalin payung di A.2.03 siapa ya
 06/12/26 22.10 - Andi Pratama: kantin lagi rame banget
 06/12/26 22.13 - Andi Pratama: oh udah bisa makasih
 06/12/26 22.17 - Putri Amelia: coba pip install ulang
@@ -484,7 +484,7 @@ Surat Undangan Pernikahan Digital.apk
 06/12/26 23.49 - Andi Pratama: haha iya
 06/12/26 23.52 - Putri Amelia: makasih semuanya 🥹
 07/12/26 07.03 - Andi Pratama: siapa yang mau nobar bola
-07/12/26 07.15 - Citra Kosma: Info: kelas DDP besok dipindah ke ruang 3111 karena proyektor rusak. Jam tetap 08.00
+07/12/26 07.15 - Citra Kosma: Info: kelas DDP besok dipindah ke ruang A.5.51 karena proyektor rusak. Jam tetap 08.00
 07/12/26 07.17 - Hana Salsabila: iya kak
 07/12/26 08.17 - Dimas Saputra: oh udah bisa makasih
 07/12/26 08.30 - Laras Ayu: semangat yang lagi begadang
@@ -539,7 +539,7 @@ Surat Undangan Pernikahan Digital.apk
 07/12/26 18.51 - Nadia Putri: gas
 07/12/26 19.02 - Laras Ayu: ini relate banget wkwk
 07/12/26 19.06 - Nadia Putri: siap
-07/12/26 19.13 - Hana Salsabila: yang tadi ninggalin payung di 2301 siapa ya
+07/12/26 19.13 - Hana Salsabila: yang tadi ninggalin payung di A.2.03 siapa ya
 07/12/26 19.14 - Vania Kurnia: ini relate banget wkwk
 07/12/26 19.30 - Ilham Maulana: ada yang ngerti cara install python di mac?
 07/12/26 20.00 - Vania Kurnia: laper
