@@ -281,7 +281,7 @@ elif halaman == "Ringkasan":
 elif halaman == "Cek Pesan":
     st.markdown('<p class="judul-halaman">Cek satu pesan</p>', unsafe_allow_html=True)
     st.markdown('<p class="sub-halaman">Tempel satu pesan. GakKelewat menebak kategorinya, membaca tanggalnya, dan mengecek tanda penipuan.</p>', unsafe_allow_html=True)
-    contoh = "Rapat pleno OLIM besok jam 7 malam di gedung A, wajib hadir semua divisi"
+    contoh = "Rapat kelompok proyek DDP besok jam 7 malam di ruang A.5.51, wajib hadir semua anggota"
     teks = st.text_area("Pesan", value=contoh, height=140)
     if st.button("Cek sekarang", type="primary") and teks.strip():
         sekarang = datetime.now()

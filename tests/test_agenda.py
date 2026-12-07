@@ -26,18 +26,18 @@ def test_pengingat_berulang_digabung():
 
 
 def test_judul_bersih_dari_sapaan_hiasan_dan_kata_relatif():
-    assert buat_judul("📢 *Halo teman-teman*\nKelas DDP besok dipindah ke ruang 3111. Jam tetap") == "Kelas DDP dipindah ke ruang 3111"
+    assert buat_judul("📢 *Halo teman-teman*\nKelas DDP besok dipindah ke ruang A.5.51. Jam tetap") == "Kelas DDP dipindah ke ruang A.5.51"
 
 
 def test_kelompok_waktu():
-    hasil = proses(["Rapat pleno besok jam 19.00 di gedung A, wajib hadir semua divisi"])
+    hasil = proses(["Rapat pleno besok jam 19.00 di ruang A.2.03, wajib hadir semua divisi"])
     assert "Besok" in kelompokkan(hasil.agenda, ACUAN)
 
 
 def test_ics_valid():
     hasil = proses([
-        "Kuliah pengganti MD1 Sabtu 12 Desember 2026 pukul 08.00 WIB di ruang 2.2304",
-        "Oprec GDGoC UI dibuka, daftar paling lambat 15 Desember lewat bit.ly/oprec",
+        "Kuliah pengganti MD1 Sabtu 12 Desember 2026 pukul 08.00 WIB di ruang A.2.03",
+        "Pendaftaran asisten dosen DDP dibuka, daftar paling lambat 15 Desember lewat bit.ly/oprec",
     ])
     ics = buat_ics(hasil.agenda, dibuat=ACUAN)
     assert ics.count("BEGIN:VEVENT") == 2

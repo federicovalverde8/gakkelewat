@@ -125,7 +125,7 @@ async def cek(update: Update, context: ContextTypes.DEFAULT_TYPE):
 async def kata_kunci(update: Update, context: ContextTypes.DEFAULT_TYPE):
     layanan.db.daftarkan_obrolan(update.effective_chat.id, str(update.effective_chat.type), update.effective_chat.title or "")
     kata = layanan.atur_kata_kunci(update.effective_chat.id, " ".join(context.args))
-    teks = f"Kata kunci disimpan: {', '.join(kata)}" if kata else "Kata kunci dikosongkan. Contoh: /katakunci DDP, Kelas C, OLIM"
+    teks = f"Kata kunci disimpan: {', '.join(kata)}" if kata else "Kata kunci dikosongkan. Contoh: /katakunci DDP, Kelas C, Kalkulus"
     await update.effective_message.reply_text(teks)
 
 

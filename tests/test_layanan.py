@@ -13,16 +13,16 @@ def layanan():
 
 def test_pesan_grup_tersimpan_sekali(layanan):
     waktu = datetime(2026, 12, 7, 10)
-    teks = "Rapat pleno OLIM Rabu 9 Desember jam 19.00 di gedung A, wajib hadir semua divisi"
-    _, baru = layanan.terima_pesan_grup(-1, "Panitia", "Kevin", teks, waktu)
-    _, lagi = layanan.terima_pesan_grup(-1, "Panitia", "Nadia", "reminder rapat pleno OLIM Rabu 9 Desember jam 19.00 wajib hadir", waktu)
+    teks = "Rapat pleno panitia angkatan Rabu 9 Desember jam 19.00 di ruang A.2.03, wajib hadir semua divisi"
+    _, baru = layanan.terima_pesan_grup(-1, "Angkatan", "Kevin", teks, waktu)
+    _, lagi = layanan.terima_pesan_grup(-1, "Angkatan", "Nadia", "reminder rapat pleno panitia angkatan Rabu 9 Desember jam 19.00 wajib hadir", waktu)
     agenda = layanan.db.daftar_agenda(-1)
     assert len(baru) == 1 and lagi == []
     assert len(agenda) == 1 and agenda[0].jumlah_sumber == 2
 
 
 def test_pengingat_h1_dan_2_jam(layanan):
-    layanan.terima_tempelan(1, "Rapat pleno Rabu 9 Desember jam 19.00 di gedung A, wajib hadir", datetime(2026, 12, 7, 10))
+    layanan.terima_tempelan(1, "Rapat pleno Rabu 9 Desember jam 19.00 di ruang A.2.03, wajib hadir", datetime(2026, 12, 7, 10))
     assert [j for _, _, j in layanan.pengingat_jatuh_tempo(datetime(2026, 12, 8, 12))] == []
     jatuh_tempo = layanan.pengingat_jatuh_tempo(datetime(2026, 12, 8, 20))
     assert [j for _, _, j in jatuh_tempo] == ["besok"]
