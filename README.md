@@ -174,11 +174,11 @@ gakkelewat/
 
 | Nama | NPM | Bagian |
 |---|---|---|
-| (isi) | (isi) | Pembaca chat dan pembaca tanggal |
-| (isi) | (isi) | Machine learning, klasifikasi, deteksi penipuan, evaluasi |
-| (isi) | (isi) | Agenda, web, bot Telegram, kalender, desain Figma |
+| Aldiano Kautsar Fadillah | 2606887430 | Pembaca chat dan pembaca tanggal |
+| Arya Setyo Prabowo | 2606858954 | Machine learning, klasifikasi, deteksi penipuan, evaluasi |
+| Frederico Antonio Thamrin | 2606748295 | Agenda, web, bot Telegram, kalender, desain Figma |
 
-Asisten dosen pembimbing: (isi)
+Kelompok 16 · Asisten dosen pembimbing: RND
 
 ## Penggunaan AI
 
