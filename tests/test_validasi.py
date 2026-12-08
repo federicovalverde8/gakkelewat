@@ -7,8 +7,8 @@ from gakkelewat.validasi import hitung_validasi
 AWAL = datetime(2026, 12, 1, 8)
 
 
-def hasil(menit, grup="Angkatan", penting=False, kategori="OBROLAN"):
-    pesan = Pesan(AWAL + timedelta(minutes=menit), "Anggota", "isi pesan", grup)
+def hasil(menit, grup="Angkatan", penting=False, kategori="OBROLAN", teks="isi pesan"):
+    pesan = Pesan(AWAL + timedelta(minutes=menit), "Anggota", teks, grup)
     return SimpleNamespace(pesan=pesan, penting=penting, kategori=kategori)
 
 
@@ -72,3 +72,20 @@ def test_tabel_markdown_memakai_format_angka_indonesia():
     assert "| Ukuran | Hasil |" in teks
     assert "2.000" in teks
     assert "0,1%" in teks
+
+
+def test_pertanyaan_ulang_soal_info_dihitung():
+    daftar = [
+        hasil(0, teks="deadline TK1 Kalkulus kapan ya?"),
+        hasil(1, teks="guys kelas DDP besok ruangannya di mana?"),
+        hasil(2, teks="ada yang tau link form oprec nya ga"),
+        hasil(3, teks="info rapat kelompok dong"),
+        hasil(4, teks="makan siang dimana enak?"),
+        hasil(5, teks="wkwk iya"),
+        hasil(6, teks="Kuis DDP Rabu jam 10.00 di lab", penting=True, kategori="TUGAS"),
+        hasil(7, teks="kapan-kapan main yuk"),
+    ]
+    data = hitung_validasi(daftar, [])
+    assert data.tanya_info == 4
+    assert data.persen_tanya_info == 50.0
+    assert "| Pertanyaan yang menanyakan ulang info (kapan, di mana, link) | 4 (50,0%) |" in data.ke_markdown()
