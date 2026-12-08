@@ -9,15 +9,23 @@ from .proses import GakKelewat
 from .ringkasan import teks_ringkasan
 
 
-def perintah_ringkas(argumen):
-    mesin = GakKelewat()
+PESAN_KOSONG = "Tidak ada pesan yang terbaca. Pastikan file berasal dari fitur Export Chat WhatsApp atau Telegram."
+
+
+def baca_semua(daftar_berkas):
     semua_pesan = []
-    for path in argumen.berkas:
+    for path in daftar_berkas:
         path = Path(path)
         semua_pesan += baca_berkas(path.name, path.read_bytes())
+    return semua_pesan
+
+
+def perintah_ringkas(argumen):
+    semua_pesan = baca_semua(argumen.berkas)
     if not semua_pesan:
-        print("Tidak ada pesan yang terbaca. Pastikan file berasal dari fitur Export Chat WhatsApp atau Telegram.")
+        print(PESAN_KOSONG)
         return 1
+    mesin = GakKelewat()
     if argumen.acuan == "terakhir":
         acuan = max(p.waktu for p in semua_pesan)
     elif argumen.acuan:
@@ -42,6 +50,23 @@ def perintah_cek(argumen):
     return 0
 
 
+def perintah_validasi(argumen):
+    from .validasi import validasi_pesan
+
+    semua_pesan = baca_semua(argumen.berkas)
+    if not semua_pesan:
+        print(PESAN_KOSONG)
+        return 1
+    kata_kunci = [k.strip() for k in argumen.kata_kunci.split(",")] if argumen.kata_kunci else []
+    tabel = validasi_pesan(GakKelewat(), semua_pesan, kata_kunci).ke_markdown()
+    print(f"Data validasi dari {len(argumen.berkas)} file export chat:\n")
+    print(tabel)
+    if argumen.simpan:
+        Path(argumen.simpan).write_text(tabel + "\n", encoding="utf-8")
+        print(f"\nTabel tersimpan di {argumen.simpan}. Isi chat tidak ikut disimpan, hanya angka.")
+    return 0
+
+
 def perintah_evaluasi(_):
     from .evaluasi import cetak_semua
 
@@ -63,6 +88,12 @@ def main(argv=None):
     cek = sub.add_parser("cek", help="Cek satu pesan: kategori, waktu, dan penipuan")
     cek.add_argument("teks", nargs="+")
     cek.set_defaults(fungsi=perintah_cek)
+
+    validasi = sub.add_parser("validasi", help="Hitung data pendukung masalah dari export grup chat")
+    validasi.add_argument("berkas", nargs="+", help="File .txt/.zip WhatsApp atau result.json Telegram")
+    validasi.add_argument("--kata-kunci", default="", help="Kata kunci pribadi dipisah koma")
+    validasi.add_argument("--simpan", default="", help="Simpan tabel Markdown ke file ini")
+    validasi.set_defaults(fungsi=perintah_validasi)
 
     evaluasi = sub.add_parser("evaluasi", help="Hitung akurasi semua model")
     evaluasi.set_defaults(fungsi=perintah_evaluasi)
