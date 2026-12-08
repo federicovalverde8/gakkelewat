@@ -32,10 +32,14 @@ Penelitian tentang grup WhatsApp akademik hasilnya **belum seragam**. Studi di U
 
 ### Data dari grup kami sendiri
 
-Kami memvalidasi masalah dengan dua cara:
+Kami memvalidasi masalah langsung dari grup chat sungguhan yang kami ikuti, memakai perintah `python -m gakkelewat validasi`. Perintah ini menghitung:
 
-1. **Mengukur grup chat sungguhan** yang kami ikuti dengan perintah `python -m gakkelewat validasi`. Perintah ini menghitung berapa pesan masuk per hari, berapa persen yang penting, berapa pesan lain yang menimbun sebuah pesan penting dalam 24 jam, dan berapa agenda yang sampai harus diingatkan berulang. Hanya angka yang disimpan, isi chat tidak diunggah. Cara dan hasilnya ada di [docs/data-validasi.md](docs/data-validasi.md).
-2. **Survei singkat** ke teman seangkatan tentang jumlah grup, berapa kali ketinggalan info, dan pengalaman menerima pesan penipuan. Pertanyaan dan hasilnya ada di [docs/survei.md](docs/survei.md).
+- berapa pesan masuk per hari dan berapa persen yang benar-benar penting,
+- berapa pesan lain yang masuk dalam 24 jam setelah sebuah pesan penting, yaitu seberapa dalam pesan itu tertimbun,
+- berapa pesan yang menanyakan ulang info yang sebenarnya sudah diumumkan, misalnya "deadline-nya kapan ya?" atau "ruangannya di mana?",
+- berapa agenda yang sampai harus diingatkan lebih dari sekali.
+
+Pertanyaan ulang dan pengingat berulang adalah bukti langsung bahwa ada anggota grup yang ketinggalan info. Hanya angka yang disimpan, isi chat dan nama tidak diunggah. Cara dan hasilnya ada di [docs/data-validasi.md](docs/data-validasi.md).
 
 ## Kenapa tidak memakai fitur yang sudah ada?
 
@@ -54,7 +58,7 @@ GakKelewat mengisi celah di antara semuanya: membaca banyak grup sekaligus, meng
 ## Cara kami memecahkan masalah
 
 1. **Menemukan masalah.** Berawal dari pengalaman kami sendiri sebagai mahasiswa baru yang tergabung di banyak grup, lalu didiskusikan saat bimbingan dengan asisten dosen.
-2. **Memvalidasi.** Mencari data publik, membandingkan penelitian yang hasilnya berbeda, mengukur grup sendiri, menyebar survei, dan membandingkan fitur yang sudah ada (bagian di atas).
+2. **Memvalidasi.** Mencari data publik, membandingkan penelitian yang hasilnya berbeda, mengukur grup sendiri, dan membandingkan fitur yang sudah ada (bagian di atas).
 3. **Memecah masalah besar menjadi tiga.** Membaca chat (format WhatsApp dan Telegram berbeda-beda), memahami pesan (penting atau tidak, kapan waktunya, penipuan atau bukan), dan menyajikan hasil (agenda, pengingat, kalender). Pembagian tugas tim mengikuti tiga bagian ini.
 4. **Memilih pendekatan yang bisa dijelaskan.** Kami sengaja tidak memakai layanan AI berbayar untuk menebak pesan penting. Naive Bayes dan aturan buatan sendiri bisa berjalan di laptop tanpa internet, isi chat tidak dikirim ke pihak lain, dan setiap keputusan bisa dijelaskan (misalnya "skor naik karena menyebut waktu dan bergaya pengumuman").
 5. **Mengukur lalu memperbaiki.** Setiap model diuji dengan validasi silang. Contohnya, Naive Bayes saja hanya mencapai akurasi 67,0% untuk 7 kategori. Setelah ditambah kata sinyal tiap kategori, akurasi naik menjadi 76,3%. Kasus tanggal yang salah dibaca dijadikan kasus uji baru sebelum kodenya diperbaiki.
@@ -133,7 +137,7 @@ pytest                 # jalankan semua tes
 pytest --cov           # jalankan tes sekaligus mengukur coverage
 ```
 
-- **128 tes** di folder `tests/`, dikelompokkan per modul. Dua di antaranya ditandai `xfail` karena memang batasan yang sudah diketahui (lihat Batasan).
+- **129 tes** di folder `tests/`, dikelompokkan per modul. Dua di antaranya ditandai `xfail` karena memang batasan yang sudah diketahui (lihat Batasan).
 - **Coverage sekitar 98%** dari baris kode di folder `gakkelewat/`. Batas minimum diatur 90% di `pyproject.toml`, jadi tes dianggap gagal kalau coverage turun di bawah itu. `app_web.py` dan `bot_telegram.py` tidak diukur karena hanya berisi tampilan. Semua logikanya dipindah ke `gakkelewat/layanan.py` dan `gakkelewat/proses.py` yang coverage-nya 100%.
 - **Continuous integration.** Setiap push ke GitHub menjalankan semua tes secara otomatis lewat [GitHub Actions](.github/workflows/tes.yml).
 - **Test driven development.** Fitur baru ditulis dengan urutan: tulis tes dulu sampai gagal, tulis kode sampai tes lulus, lalu rapikan. Contohnya fitur validasi data grup, terlihat dari urutan commit:
@@ -225,7 +229,7 @@ gakkelewat/
 │   ├── __main__.py            perintah terminal
 │   └── penipuan/              aturan modus, cek link, detektor
 ├── data/                      dataset, contoh chat, kasus uji tanggal
-├── docs/                      gambar, data validasi, survei
+├── docs/                      gambar dan data validasi
 ├── tests/                     unit test pytest
 ├── .github/workflows/         tes otomatis GitHub Actions
 └── pyproject.toml             pengaturan pytest dan coverage
