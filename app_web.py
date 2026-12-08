@@ -1,4 +1,5 @@
 import html
+import zipfile
 from datetime import datetime, timedelta
 from pathlib import Path
 
@@ -131,6 +132,8 @@ for nama, isi in sumber:
         semua_pesan += baca_cache(nama, isi)
     except ValueError as kesalahan:
         galat.append(f"{nama}: {kesalahan}")
+    except (zipfile.BadZipFile, UnicodeDecodeError):
+        galat.append(f"{nama}: file rusak atau bukan export chat. Coba ekspor ulang dari WhatsApp atau Telegram.")
 for pesan in galat:
     st.sidebar.error(pesan)
 
