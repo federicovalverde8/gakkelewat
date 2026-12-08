@@ -37,10 +37,24 @@ Kami memvalidasi masalah dengan dua cara:
 1. **Mengukur grup chat sungguhan** yang kami ikuti dengan perintah `python -m gakkelewat validasi`. Perintah ini menghitung berapa pesan masuk per hari, berapa persen yang penting, berapa pesan lain yang menimbun sebuah pesan penting dalam 24 jam, dan berapa agenda yang sampai harus diingatkan berulang. Hanya angka yang disimpan, isi chat tidak diunggah. Cara dan hasilnya ada di [docs/data-validasi.md](docs/data-validasi.md).
 2. **Survei singkat** ke teman seangkatan tentang jumlah grup, berapa kali ketinggalan info, dan pengalaman menerima pesan penipuan. Pertanyaan dan hasilnya ada di [docs/survei.md](docs/survei.md).
 
+## Kenapa tidak memakai fitur yang sudah ada?
+
+Sebelum membuat GakKelewat, kami membandingkan cara-cara yang sudah biasa dipakai mahasiswa.
+
+| Cara yang sudah ada | Kekurangannya untuk masalah ini |
+|---|---|
+| Menyematkan (pin) pesan di grup WhatsApp | Paling banyak 4 pesan per chat dan ada batas waktunya. Di grup, admin bisa membatasi siapa yang boleh pin, dan anggota yang baru masuk tidak melihat pin lama ([WABetaInfo](https://wabetainfo.com/whatsapp-is-rolling-out-support-for-up-to-4-pinned-messages/), [Gizmodo](https://gizmodo.com.au/?p=1941747)) |
+| Ringkasan Pesan dengan Meta AI di WhatsApp | Merangkum pesan yang belum dibaca di satu chat, sudah ada dalam Bahasa Indonesia tetapi diluncurkan bertahap dan harus diaktifkan sendiri ([Antara](https://jatim.antaranews.com/berita/988725/whatsapp-bawa-fitur-message-summaries-ke-indonesia), [WhatsApp](https://blog.whatsapp.com/catch-up-on-conversations-with-private-message-summaries?lang=id)). Ringkasannya berupa poin-poin, bukan agenda bertanggal yang menggabungkan banyak grup dan mengingatkan menjelang deadline |
+| Membisukan grup atau membintangi pesan | Grup yang dibisukan membuat info penting ikut terlewat, sedangkan membintangi pesan harus dilakukan manual satu per satu |
+| Notifikasi SCELE atau situs mata kuliah | Hanya berisi info resmi mata kuliah. Kuliah pengganti yang diumumkan kosma, rapat kepanitiaan, oprec, dan iuran tetap hanya ada di grup chat |
+| Mencatat sendiri di Google Calendar atau aplikasi to-do | Harus disalin satu per satu, dan justru sering lupa dicatat saat grup sedang ramai |
+
+GakKelewat mengisi celah di antara semuanya: membaca banyak grup sekaligus, mengubah pesan penting menjadi agenda bertanggal, menggabungkan pengingat yang dikirim berulang, mengingatkan sehari dan 2 jam sebelumnya, bisa masuk ke Google Calendar, dan menandai pesan penipuan. Semua diproses di perangkat sendiri.
+
 ## Cara kami memecahkan masalah
 
 1. **Menemukan masalah.** Berawal dari pengalaman kami sendiri sebagai mahasiswa baru yang tergabung di banyak grup, lalu didiskusikan saat bimbingan dengan asisten dosen.
-2. **Memvalidasi.** Mencari data publik, membandingkan penelitian yang hasilnya berbeda, lalu mengukur grup sendiri dan menyebar survei (bagian di atas).
+2. **Memvalidasi.** Mencari data publik, membandingkan penelitian yang hasilnya berbeda, mengukur grup sendiri, menyebar survei, dan membandingkan fitur yang sudah ada (bagian di atas).
 3. **Memecah masalah besar menjadi tiga.** Membaca chat (format WhatsApp dan Telegram berbeda-beda), memahami pesan (penting atau tidak, kapan waktunya, penipuan atau bukan), dan menyajikan hasil (agenda, pengingat, kalender). Pembagian tugas tim mengikuti tiga bagian ini.
 4. **Memilih pendekatan yang bisa dijelaskan.** Kami sengaja tidak memakai layanan AI berbayar untuk menebak pesan penting. Naive Bayes dan aturan buatan sendiri bisa berjalan di laptop tanpa internet, isi chat tidak dikirim ke pihak lain, dan setiap keputusan bisa dijelaskan (misalnya "skor naik karena menyebut waktu dan bergaya pengumuman").
 5. **Mengukur lalu memperbaiki.** Setiap model diuji dengan validasi silang. Contohnya, Naive Bayes saja hanya mencapai akurasi 67,0% untuk 7 kategori. Setelah ditambah kata sinyal tiap kategori, akurasi naik menjadi 76,3%. Kasus tanggal yang salah dibaca dijadikan kasus uji baru sebelum kodenya diperbaiki.
