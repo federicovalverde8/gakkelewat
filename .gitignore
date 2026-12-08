@@ -9,3 +9,5 @@ venv/
 .env
 data/gakkelewat.db
 *.ics
+.coverage
+htmlcov/
