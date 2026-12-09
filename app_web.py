@@ -36,6 +36,7 @@ html, body, [class*="css"], .stMarkdown, .stButton button, .stTextInput input, .
 [data-testid="stSidebar"] * { color: #FFFFFF; }
 [data-testid="stSidebar"] input, [data-testid="stSidebar"] textarea { color: #16182F !important; }
 [data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] { background: rgba(255,255,255,0.06); border: 1.5px dashed rgba(255,255,255,0.35); }
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] button, [data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] button * { color: #16182F !important; }
 [data-testid="stSidebar"] .stButton button { background: #FFD84D; color: #16182F; border: none; font-weight: 700; width: 100%; }
 [data-testid="stSidebar"] .stButton button * { color: #16182F; }
 .logo { font-weight: 800; font-size: 26px; margin-bottom: 4px; }
