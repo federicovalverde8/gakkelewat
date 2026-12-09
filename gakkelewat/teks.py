@@ -25,8 +25,13 @@ KATA_UMUM = {
 }
 
 
+UANG_RUPIAH = re.compile(r"rp\d.*")
+
+
 def _rapikan_leet(cocok):
     kata = cocok.group(0)
+    if UANG_RUPIAH.fullmatch(kata):
+        return kata
     jumlah_angka = sum(ch.isdigit() for ch in kata)
     jumlah_huruf = sum(ch.isalpha() for ch in kata)
     if jumlah_angka > jumlah_huruf:
