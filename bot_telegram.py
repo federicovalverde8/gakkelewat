@@ -1,6 +1,8 @@
+import asyncio
 import io
 import logging
 import os
+import threading
 import zipfile
 from datetime import datetime, time
 from pathlib import Path
@@ -249,13 +251,8 @@ async def setelah_mulai(aplikasi):
     await aplikasi.bot.set_my_commands([BotCommand(nama, keterangan) for nama, keterangan in PERINTAH])
 
 
-def main():
+def buat_aplikasi(token):
     global layanan
-    logging.basicConfig(format="%(asctime)s %(levelname)s %(message)s", level=logging.INFO)
-    muat_env()
-    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-    if not token:
-        raise SystemExit("TELEGRAM_BOT_TOKEN belum diisi. Salin .env.contoh menjadi .env lalu isi token dari @BotFather.")
     layanan = LayananBot()
     aplikasi = Application.builder().token(token).post_init(setelah_mulai).build()
     aplikasi.add_handler(CommandHandler(["start", "bantuan", "help"], mulai))
@@ -276,7 +273,26 @@ def main():
         raise SystemExit('Fitur pengingat butuh job queue. Install: pip install "python-telegram-bot[job-queue]"')
     aplikasi.job_queue.run_repeating(cek_pengingat, interval=300, first=15)
     aplikasi.job_queue.run_daily(kirim_ringkasan_pagi, time=time(7, 0, tzinfo=ZONA))
-    aplikasi.run_polling(allowed_updates=Update.ALL_TYPES)
+    return aplikasi
+
+
+def jalankan_di_latar(token):
+    def jalan():
+        asyncio.set_event_loop(asyncio.new_event_loop())
+        buat_aplikasi(token).run_polling(allowed_updates=Update.ALL_TYPES, stop_signals=None, close_loop=False)
+
+    utas = threading.Thread(target=jalan, name="bot-telegram", daemon=True)
+    utas.start()
+    return utas
+
+
+def main():
+    logging.basicConfig(format="%(asctime)s %(levelname)s %(message)s", level=logging.INFO)
+    muat_env()
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    if not token:
+        raise SystemExit("TELEGRAM_BOT_TOKEN belum diisi. Salin .env.contoh menjadi .env lalu isi token dari @BotFather.")
+    buat_aplikasi(token).run_polling(allowed_updates=Update.ALL_TYPES)
 
 
 if __name__ == "__main__":

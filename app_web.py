@@ -26,6 +26,21 @@ LINK_ARSITEKTUR = "https://www.figma.com/board/ZMjS9ZU9Cnvl91sKW1mXak"
 
 st.set_page_config(page_title="GakKelewat", page_icon="📌", layout="wide")
 
+
+@st.cache_resource
+def nyalakan_bot():
+    try:
+        token = str(st.secrets.get("TELEGRAM_BOT_TOKEN", "")).strip()
+    except Exception:
+        token = ""
+    if not token:
+        return None
+    from bot_telegram import jalankan_di_latar
+    return jalankan_di_latar(token)
+
+
+nyalakan_bot()
+
 CSS = """
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
