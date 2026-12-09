@@ -274,9 +274,9 @@ gakkelewat/
 
 | Nama | NPM | Bagian |
 |---|---|---|
-| Aldiano Kautsar Fadillah | 2606887430 | Pembaca chat dan pembaca tanggal |
-| Arya Setyo Prabowo | 2606858954 | Machine learning, klasifikasi, deteksi penipuan, evaluasi |
-| Frederico Antonio Thamrin | 2606748295 | Agenda, web, bot Telegram, kalender, validasi data, desain Figma |
+| Aldiano Kautsar Fadillah | 2606887430 | Presentasi slide 10 dan 13 di video |
+| Arya Setyo Prabowo | 2606858954 | Machine learning, klasifikasi, deteksi penipuan, evaluasi, demo bot di video |
+| Frederico Antonio Thamrin | 2606748295 | Pembaca chat, pembaca tanggal, agenda, web, bot Telegram, kalender, validasi data, survei, desain Figma |
 
 Kelompok 16 · Asisten dosen pembimbing: RND
 
