@@ -7,7 +7,6 @@ import pytest
 from gakkelewat.waktu import cari_semua_waktu, waktu_utama
 
 KASUS = list(csv.DictReader(open(Path(__file__).resolve().parent.parent / "data" / "uji_tanggal.csv", encoding="utf-8")))
-BELUM_DIDUKUNG = {"kumpul dua hari lagi di sekre", "rapat Jumat minggu depan"}
 
 
 def _sama(hasil, harapan):
@@ -22,8 +21,6 @@ def _sama(hasil, harapan):
 
 @pytest.mark.parametrize("kasus", KASUS, ids=[k["teks"][:40] for k in KASUS])
 def test_kasus_uji_tanggal(kasus):
-    if kasus["teks"] in BELUM_DIDUKUNG:
-        pytest.xfail("Batasan yang sudah diketahui, ditulis di README")
     hasil = waktu_utama(kasus["teks"], datetime.fromisoformat(kasus["acuan"]), utamakan_tenggat=True)
     assert _sama(hasil, kasus["harapan"])
 
