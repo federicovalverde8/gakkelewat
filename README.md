@@ -137,7 +137,7 @@ pytest                 # jalankan semua tes
 pytest --cov           # jalankan tes sekaligus mengukur coverage
 ```
 
-- **129 tes** di folder `tests/`, dikelompokkan per modul. Dua di antaranya ditandai `xfail` karena memang batasan yang sudah diketahui (lihat Batasan).
+- **131 tes** di folder `tests/`, dikelompokkan per modul, dan semuanya lulus.
 - **Coverage sekitar 98%** dari baris kode di folder `gakkelewat/`. Batas minimum diatur 90% di `pyproject.toml`, jadi tes dianggap gagal kalau coverage turun di bawah itu. `app_web.py` dan `bot_telegram.py` tidak diukur karena hanya berisi tampilan. Semua logikanya dipindah ke `gakkelewat/layanan.py` dan `gakkelewat/proses.py` yang coverage-nya 100%.
 - **Continuous integration.** Setiap push ke GitHub menjalankan semua tes secara otomatis lewat [GitHub Actions](.github/workflows/tes.yml).
 - **Test driven development.** Fitur baru ditulis dengan urutan: tulis tes dulu sampai gagal, tulis kode sampai tes lulus, lalu rapikan. Contohnya fitur validasi data grup, terlihat dari urutan commit:
@@ -159,7 +159,7 @@ Jalankan `python -m gakkelewat evaluasi`. Hasil saat ini:
 | Deteksi penipuan | Aturan + cek link saja | F1 94,7% |
 | Deteksi penipuan | Naive Bayes saja | F1 80,5% |
 | Deteksi penipuan | Gabungan (dipakai aplikasi) | F1 95,1% |
-| Pembaca tanggal | 46 kasus uji | 95,7% benar |
+| Pembaca tanggal | 46 kasus uji | 100% benar |
 
 Semua angka dihitung dengan validasi silang 5 lipatan pada dataset buatan tim (`data/dataset_pesan_grup.csv` berisi 224 pesan, `data/dataset_penipuan.csv` berisi 160 pesan). Dataset ini masih kecil, jadi akurasi pada chat sungguhan bisa lebih rendah. Menambah contoh asli dari grup sendiri adalah cara termudah untuk meningkatkan akurasi.
 
@@ -246,7 +246,7 @@ gakkelewat/
 ## Batasan
 
 - WhatsApp tidak menyediakan bot gratis resmi, jadi grup WhatsApp dibaca lewat file export. Pemantauan langsung hanya bisa di grup Telegram.
-- Pembaca tanggal belum paham angka yang ditulis huruf (*dua hari lagi*) dan gabungan seperti *Jumat minggu depan*.
+- Pembaca tanggal sudah lulus 46 kasus uji, tapi bahasa chat sangat beragam. Bentuk seperti *sehari lagi* atau tanggal yang ditulis huruf seluruhnya belum dikenali.
 - Jam tanpa keterangan (*jam 7*) bisa berarti pagi atau malam. GakKelewat memakai tebakan: jam 1 sampai 5 dianggap sore, dan malam kalau ada kata *malam* di pesan.
 - Dataset latih masih kecil dan dibuat oleh tim.
 
