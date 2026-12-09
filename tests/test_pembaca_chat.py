@@ -40,7 +40,7 @@ def test_urutan_bulan_hari_format_amerika():
 
 def test_nama_grup_dari_nama_berkas():
     assert nama_grup_dari_berkas("Chat WhatsApp dengan Angkatan Fasilkom 2026.txt") == "Angkatan Fasilkom 2026"
-    assert nama_grup_dari_berkas("WhatsApp Chat with Panitia OLIM.txt") == "Panitia OLIM"
+    assert nama_grup_dari_berkas("WhatsApp Chat with Kelas DDP C.txt") == "Kelas DDP C"
 
 
 def test_baca_zip():
@@ -66,3 +66,30 @@ def test_baca_json_telegram():
 def test_teks_tempel_tanpa_format_dipecah_per_paragraf():
     pesan = baca_teks_tempel("Rapat besok jam 7\n\nIuran kas 20 ribu", datetime(2026, 12, 7, 10))
     assert len(pesan) == 2
+
+
+def test_format_berkas_yang_tidak_didukung():
+    import pytest
+
+    with pytest.raises(ValueError, match="Format belum didukung"):
+        baca_berkas("catatan.docx", b"isi")
+
+
+def test_zip_tanpa_txt_ditolak():
+    import pytest
+
+    wadah = io.BytesIO()
+    with zipfile.ZipFile(wadah, "w") as arsip:
+        arsip.writestr("foto.jpg", b"bukan chat")
+    with pytest.raises(ValueError, match="Tidak ada file .txt"):
+        baca_berkas("Chat WhatsApp dengan Kelas.zip", wadah.getvalue())
+
+
+def test_telegram_lewat_baca_berkas_dan_teks_berformat():
+    data = {"name": "Kelas DDP C", "messages": [
+        {"type": "service", "date": "2026-12-01T08:00:00"},
+        {"type": "message", "date": "2026-12-01T09:00:00", "from": "Citra", "text": ["Kuis DDP ", {"type": "bold", "text": "Rabu jam 10.00"}]},
+        {"type": "message", "date": "2026-12-01T09:05:00", "from": None, "text": {"type": "tidak dikenal"}},
+    ]}
+    pesan = baca_berkas("result.json", json.dumps(data).encode("utf-8"))
+    assert [(p.pengirim, p.teks, p.grup) for p in pesan] == [("Citra", "Kuis DDP Rabu jam 10.00", "Kelas DDP C")]

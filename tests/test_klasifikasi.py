@@ -25,8 +25,8 @@ def test_deadline_tugas_penting(klasifikator):
 
 
 def test_rapat_dan_jadwal(klasifikator):
-    assert periksa(klasifikator, "Rapat pleno besok jam 7 malam di gedung A, wajib hadir").kategori == "RAPAT"
-    assert periksa(klasifikator, "Kuliah pengganti MD1 hari Sabtu jam 08.00 di ruang 2.2304").kategori == "JADWAL"
+    assert periksa(klasifikator, "Rapat pleno besok jam 7 malam di ruang A.2.03, wajib hadir").kategori == "RAPAT"
+    assert periksa(klasifikator, "Kuliah pengganti MD1 hari Sabtu jam 08.00 di ruang A.2.03").kategori == "JADWAL"
 
 
 def test_obrolan_tidak_penting(klasifikator):
