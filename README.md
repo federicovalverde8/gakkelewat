@@ -8,7 +8,7 @@ GakKelewat membaca grup chat angkatan, kelas, dan kepanitiaan, lalu menyaring pe
 
 Proyek Kelompok **Dasar-Dasar Pemrograman 1**, Fakultas Ilmu Komputer Universitas Indonesia, Semester Gasal 2026/2027.
 
-**Coba langsung:** buka [gakkelewat.streamlit.app](https://gakkelewat.streamlit.app), lalu tekan **Coba pakai contoh chat**. Bot Telegram-nya [@gakkelewat16_bot](https://t.me/gakkelewat16_bot), aktif selama `bot_telegram.py` dijalankan (lihat bagian Cara menjalankan).
+**Coba langsung:** buka [gakkelewat.streamlit.app](https://gakkelewat.streamlit.app), lalu tekan **Coba pakai contoh chat**. Bot Telegram-nya [@gakkelewat16_bot](https://t.me/gakkelewat16_bot), ikut menyala bersama web.
 
 ![Fondasi desain GakKelewat](docs/gambar/fondasi-desain.png)
 
@@ -218,6 +218,8 @@ pytest --cov
 3. Salin `.env.contoh` menjadi `.env`, isi `TELEGRAM_BOT_TOKEN`.
 4. Jalankan `python bot_telegram.py`.
 5. Kirim `/start` ke bot, kirim file export chat, atau masukkan bot ke grup Telegram.
+
+Di Streamlit Community Cloud, bot ikut menyala bersama web. Caranya: buka **Manage app → Settings → Secrets**, lalu isi `TELEGRAM_BOT_TOKEN = "token dari BotFather"`. Web menjalankan bot di latar belakang selama app aktif. Jangan jalankan `python bot_telegram.py` di laptop pada saat yang sama, karena Telegram hanya mengizinkan satu bot membaca pesan dalam satu waktu.
 
 ### Cara export chat
 
