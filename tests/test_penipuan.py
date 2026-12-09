@@ -45,3 +45,14 @@ def test_minta_otp_bahaya_tapi_sms_otp_resmi_tidak(detektor):
 
 def test_pesan_biasa_aman(detektor):
     assert detektor.periksa("Ma, aku udah sampai kos ya, besok kuliah pagi").tingkat == AMAN
+
+
+@pytest.mark.parametrize("url, alasan", [
+    ("http://login@bca-verifikasi.xyz/akun", "tanda @"),
+    ("https://xn--tokpedia-9ya.com/promo", "punycode"),
+    ("https://drive-share.site/Undangan_Pernikahan.apk", ".apk"),
+])
+def test_ciri_link_berbahaya(pemeriksa, url, alasan):
+    hasil = pemeriksa.periksa(url)
+    assert any(alasan in a for a in hasil.alasan)
+    assert hasil.skor >= 30
