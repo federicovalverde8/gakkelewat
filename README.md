@@ -32,17 +32,17 @@ Mahasiswa baru biasanya tergabung di belasan grup sekaligus: angkatan, kelas, as
 
 Penelitian tentang grup WhatsApp akademik hasilnya **belum seragam**. Studi di Universitas Medan Area menemukan bahwa mahasiswa memang terbantu, tetapi kelebihan informasi masih menjadi tantangan ([repositori UMA](https://repositori.uma.ac.id/handle/123456789/28553)). Sebaliknya, studi pada 75 mahasiswa Universitas Negeri Padang menemukan 88% merasa tidak terlambat mendapat informasi akademik dari grup ([PESHUM, Agustus 2026](https://al-haramjournal.co.id/PESHUM/article/download/19827/12651)). Karena itu kami tidak mau hanya mengandalkan asumsi, dan bertanya langsung ke pengguna sasaran kami.
 
-### Survei ke 23 mahasiswa baru
+### Survei ke 27 mahasiswa baru
 
-Pada 9 Desember 2026 kami menyebar Google Form singkat (5 pertanyaan pilihan ganda, tanpa nama atau email) lewat chat pribadi ke mahasiswa baru angkatan 2026. Terkumpul 23 jawaban.
+Pada 9 Desember 2026 kami menyebar Google Form singkat (5 pertanyaan pilihan ganda, tanpa nama atau email) lewat chat pribadi ke mahasiswa baru angkatan 2026. Terkumpul 27 jawaban.
 
 | Temuan | Jumlah |
 |---|---|
-| Ketinggalan info penting dari grup minimal 2 kali dalam sebulan terakhir | 18 dari 23 (78%) |
-| Ikut 6 grup chat atau lebih | 16 dari 23 (70%) |
-| Pernah mendapat pesan penipuan di grup | 11 dari 23 (48%), 3 di antaranya hampir atau sudah tertipu |
-| Memakai fitur cari atau pin supaya tidak ketinggalan | 3 dari 23 (13%) |
-| Mau atau mungkin mau memakai aplikasi seperti GakKelewat | 20 dari 23 (87%) |
+| Ketinggalan info penting dari grup minimal 2 kali dalam sebulan terakhir | 22 dari 27 (81%) |
+| Ikut 6 grup chat atau lebih | 20 dari 27 (74%) |
+| Pernah mendapat pesan penipuan di grup | 13 dari 27 (48%), 3 di antaranya hampir atau sudah tertipu |
+| Memakai fitur cari atau pin supaya tidak ketinggalan | 3 dari 27 (11%) |
+| Mau atau mungkin mau memakai aplikasi seperti GakKelewat | 24 dari 27 (89%) |
 
 Ini survei kecil, jadi kami memakainya sebagai bukti pendukung, bukan gambaran semua mahasiswa. Rekap lengkap per pertanyaan ada di [docs/data-validasi.md](docs/data-validasi.md).
 
@@ -69,14 +69,14 @@ Sebelum membuat GakKelewat, kami membandingkan cara-cara yang sudah biasa dipaka
 | Notifikasi SCELE atau situs mata kuliah | Hanya berisi info resmi mata kuliah. Kuliah pengganti yang diumumkan kosma, rapat kepanitiaan, oprec, dan iuran tetap hanya ada di grup chat |
 | Mencatat sendiri di Google Calendar atau aplikasi to-do | Harus disalin satu per satu, dan justru sering lupa dicatat saat grup sedang ramai |
 
-Hasil survei kami sejalan dengan ini: hanya 3 dari 23 mahasiswa baru yang memakai fitur cari atau pin. Sisanya mengandalkan cara manual, yaitu membaca semua pesan satu per satu (9 orang), mencatat sendiri (6 orang), atau bertanya ke teman (5 orang).
+Hasil survei kami sejalan dengan ini: hanya 3 dari 27 mahasiswa baru yang memakai fitur cari atau pin. Sisanya mengandalkan cara manual, yaitu membaca semua pesan satu per satu (10 orang), mencatat sendiri (8 orang), atau bertanya ke teman (6 orang).
 
 GakKelewat mengisi celah di antara semuanya: membaca banyak grup sekaligus, mengubah pesan penting menjadi agenda bertanggal, menggabungkan pengingat yang dikirim berulang, mengingatkan sehari dan 2 jam sebelumnya, bisa masuk ke Google Calendar, dan menandai pesan penipuan. Semua diproses di perangkat sendiri.
 
 ## Cara kami memecahkan masalah
 
 1. **Menemukan masalah.** Berawal dari pengalaman kami sendiri sebagai mahasiswa baru yang tergabung di banyak grup, lalu didiskusikan saat bimbingan dengan asisten dosen.
-2. **Memvalidasi.** Mencari data publik, membandingkan penelitian yang hasilnya berbeda, menyurvei 23 mahasiswa baru, dan membandingkan fitur yang sudah ada (bagian di atas).
+2. **Memvalidasi.** Mencari data publik, membandingkan penelitian yang hasilnya berbeda, menyurvei 27 mahasiswa baru, dan membandingkan fitur yang sudah ada (bagian di atas).
 3. **Memecah masalah besar menjadi tiga.** Membaca chat (format WhatsApp dan Telegram berbeda-beda), memahami pesan (penting atau tidak, kapan waktunya, penipuan atau bukan), dan menyajikan hasil (agenda, pengingat, kalender). Pembagian tugas tim mengikuti tiga bagian ini.
 4. **Memilih pendekatan yang bisa dijelaskan.** Kami sengaja tidak memakai layanan AI berbayar untuk menebak pesan penting. Naive Bayes dan aturan buatan sendiri bisa berjalan di laptop tanpa internet, isi chat tidak dikirim ke pihak lain, dan setiap keputusan bisa dijelaskan (misalnya "skor naik karena menyebut waktu dan bergaya pengumuman").
 5. **Mengukur lalu memperbaiki.** Setiap model diuji dengan validasi silang. Contohnya, Naive Bayes saja hanya mencapai akurasi 67,0% untuk 7 kategori. Setelah ditambah kata sinyal tiap kategori, akurasi naik menjadi 76,3%. Kasus tanggal yang salah dibaca dijadikan kasus uji baru sebelum kodenya diperbaiki.

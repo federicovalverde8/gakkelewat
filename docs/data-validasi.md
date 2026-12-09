@@ -2,16 +2,16 @@
 
 Selain data publik di README, kami mengumpulkan data sendiri dengan dua cara: survei singkat ke mahasiswa baru, dan alat untuk mengukur grup chat langsung dari file export.
 
-## 1. Survei ke 23 mahasiswa baru
+## 1. Survei ke 27 mahasiswa baru
 
 ### Cara
 
 - Google Form berisi 5 pertanyaan pilihan ganda, semuanya wajib diisi, kurang dari 1 menit.
 - Disebar lewat chat pribadi hanya ke mahasiswa baru angkatan 2026, pada 9 Desember 2026.
 - Tanpa nama, email, atau login. Yang disimpan di sini hanya rekap jumlah jawaban.
-- Terkumpul 23 jawaban.
+- Terkumpul 27 jawaban.
 
-Ini survei kecil, jadi hasilnya kami pakai sebagai bukti pendukung, bukan gambaran semua mahasiswa. Dengan 23 jawaban, persentase di bawah bisa meleset sekitar 20 poin persen.
+Ini survei kecil, jadi hasilnya kami pakai sebagai bukti pendukung, bukan gambaran semua mahasiswa. Dengan 27 jawaban, persentase di bawah bisa meleset sekitar 19 poin persen.
 
 ### Hasil
 
@@ -19,53 +19,53 @@ Ini survei kecil, jadi hasilnya kami pakai sebagai bukti pendukung, bukan gambar
 
 | Jawaban | Jumlah | Persen |
 |---|---|---|
-| 1 sampai 5 | 7 | 30,4% |
-| 6 sampai 10 | 8 | 34,8% |
-| 11 sampai 20 | 4 | 17,4% |
-| Lebih dari 20 | 4 | 17,4% |
+| 1 sampai 5 | 7 | 25,9% |
+| 6 sampai 10 | 8 | 29,6% |
+| 11 sampai 20 | 7 | 25,9% |
+| Lebih dari 20 | 5 | 18,5% |
 
 **Dalam sebulan terakhir, berapa kali kamu ketinggalan info penting dari grup (deadline, pindah ruang, rapat)?**
 
 | Jawaban | Jumlah | Persen |
 |---|---|---|
-| Tidak pernah | 5 | 21,7% |
+| Tidak pernah | 5 | 18,5% |
 | 1 kali | 0 | 0,0% |
-| 2 sampai 3 kali | 11 | 47,8% |
-| Lebih dari 3 kali | 7 | 30,4% |
+| 2 sampai 3 kali | 13 | 48,1% |
+| Lebih dari 3 kali | 9 | 33,3% |
 
 **Apa yang paling sering kamu lakukan supaya tidak ketinggalan info?**
 
 | Jawaban | Jumlah | Persen |
 |---|---|---|
-| Baca semua pesan satu per satu | 9 | 39,1% |
-| Pakai fitur cari di chat | 1 | 4,3% |
-| Pin atau bintangi pesan | 2 | 8,7% |
-| Catat sendiri di kalender atau catatan | 6 | 26,1% |
-| Tanya teman | 5 | 21,7% |
+| Baca semua pesan satu per satu | 10 | 37,0% |
+| Pakai fitur cari di chat | 1 | 3,7% |
+| Pin atau bintangi pesan | 2 | 7,4% |
+| Catat sendiri di kalender atau catatan | 8 | 29,6% |
+| Tanya teman | 6 | 22,2% |
 
 **Pernah dapat pesan penipuan di grup (link aneh, file .apk, minta transfer)?**
 
 | Jawaban | Jumlah | Persen |
 |---|---|---|
-| Tidak pernah | 12 | 52,2% |
-| Pernah, tapi tidak saya klik | 8 | 34,8% |
-| Pernah, dan hampir atau sudah tertipu | 3 | 13,0% |
+| Tidak pernah | 14 | 51,9% |
+| Pernah, tapi tidak saya klik | 10 | 37,0% |
+| Pernah, dan hampir atau sudah tertipu | 3 | 11,1% |
 
 **Kalau ada aplikasi yang otomatis mengubah pesan penting di grup jadi agenda dan pengingat, kamu mau pakai?**
 
 | Jawaban | Jumlah | Persen |
 |---|---|---|
-| Ya | 14 | 60,9% |
-| Mungkin | 6 | 26,1% |
-| Tidak | 3 | 13,0% |
+| Ya | 17 | 63,0% |
+| Mungkin | 7 | 25,9% |
+| Tidak | 3 | 11,1% |
 
 ### Kesimpulan
 
-- 18 dari 23 (78%) ketinggalan info penting dari grup minimal 2 kali dalam sebulan.
-- 16 dari 23 (70%) ikut 6 grup chat atau lebih.
-- 11 dari 23 (48%) pernah mendapat pesan penipuan di grup, dan 3 orang hampir atau sudah tertipu.
-- Hanya 3 dari 23 (13%) yang memakai fitur bawaan seperti cari atau pin. Sisanya mengandalkan cara manual: membaca semua pesan, mencatat sendiri, atau bertanya ke teman.
-- 20 dari 23 (87%) mau atau mungkin mau memakai aplikasi seperti GakKelewat.
+- 22 dari 27 (81%) ketinggalan info penting dari grup minimal 2 kali dalam sebulan.
+- 20 dari 27 (74%) ikut 6 grup chat atau lebih.
+- 13 dari 27 (48%) pernah mendapat pesan penipuan di grup, dan 3 orang hampir atau sudah tertipu.
+- Hanya 3 dari 27 (11%) yang memakai fitur bawaan seperti cari atau pin. Sisanya mengandalkan cara manual: membaca semua pesan, mencatat sendiri, atau bertanya ke teman.
+- 24 dari 27 (89%) mau atau mungkin mau memakai aplikasi seperti GakKelewat.
 
 ## 2. Mengukur grup chat sendiri
 
