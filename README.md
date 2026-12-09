@@ -8,6 +8,8 @@ GakKelewat membaca grup chat angkatan, kelas, dan kepanitiaan, lalu menyaring pe
 
 Proyek Kelompok **Dasar-Dasar Pemrograman 1**, Fakultas Ilmu Komputer Universitas Indonesia, Semester Gasal 2026/2027.
 
+**Coba langsung:** buka [gakkelewat.streamlit.app](https://gakkelewat.streamlit.app), lalu tekan **Coba pakai contoh chat**. Bot Telegram-nya [@gakkelewat16_bot](https://t.me/gakkelewat16_bot), aktif selama `bot_telegram.py` dijalankan (lihat bagian Cara menjalankan).
+
 ![Fondasi desain GakKelewat](docs/gambar/fondasi-desain.png)
 
 Desain layar Agenda, Ringkasan, dan bot Telegram ada di [Figma](https://www.figma.com/design/HYjQ607zqXCfS8kc9YNw0e), diagram arsitektur di [FigJam](https://www.figma.com/board/ZMjS9ZU9Cnvl91sKW1mXak).
